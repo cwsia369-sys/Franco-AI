@@ -253,12 +253,12 @@ function HomeContent({ onStart }: { onStart: () => void }) {
           <ChevronRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
         </button>
         <div className="text-sm text-gray-400 font-medium uppercase tracking-widest">
-          Franco Niebles | Febrero 26 2026
+          Franco Niebles | Mayo 27 2026
         </div>
       </div>
       
       <div className="hidden print-only text-sm text-gray-500 font-medium uppercase tracking-widest mt-8">
-        Franco Niebles | Febrero 26 2026
+        Franco Niebles | Mayo 27 2026
       </div>
       
       <div className="mt-24 grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
@@ -413,7 +413,11 @@ function renderSectionContent(id: SectionId) {
           <div className="flex flex-wrap gap-4 mb-8">
             <div className="flex items-center px-4 py-2 bg-inst-blue/5 text-inst-blue rounded-full text-sm font-bold">
               <Clock className="w-4 h-4 mr-2" />
-              Duración: 8 horas (2 sesiones de 4 hrs)
+              Duración: 1 día (2 jornadas de 4 hrs c/u)
+            </div>
+            <div className="flex items-center px-4 py-2 bg-inst-blue/5 text-inst-blue rounded-full text-sm font-bold">
+              <Users className="w-4 h-4 mr-2" />
+              Capacidad: 100 personas (divididas en 2 jornadas)
             </div>
             <div className="flex items-center px-4 py-2 bg-inst-blue/5 text-inst-blue rounded-full text-sm font-bold">
               <MapPin className="w-4 h-4 mr-2" />
@@ -522,8 +526,12 @@ function renderSectionContent(id: SectionId) {
               <TrendingUp className="w-32 h-32" />
             </div>
             <h4 className="text-sm uppercase tracking-widest font-bold mb-2 opacity-80">Inversión Total</h4>
-            <div className="text-5xl font-serif font-bold mb-4">$35.000.000 COP</div>
-            <p className="text-blue-100 text-sm">Workshop presencial – 8 horas (2 sesiones de 4 hrs)</p>
+            <div className="text-5xl font-serif font-bold mb-4">$35.000.000 COP <span className="text-xl font-sans font-normal text-blue-200 block sm:inline sm:ml-2">+ impuestos</span></div>
+            <p className="text-blue-100 text-sm">
+              Workshop presencial en 1 día — 2 jornadas (cada una de 4 horas)
+              <br />
+              <span className="font-semibold text-white">Capacidad total:</span> 100 personas (divididas en las dos jornadas)
+            </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
